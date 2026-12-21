@@ -10,6 +10,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
-      - run: npm ci
-      - run: npm test
+      - name: Run the OAPP checks
+        run: |
+          dir="$(dirname "$(find . -name package.json -not -path '*/node_modules/*' | head -1)")"
+          echo "Running in: $dir"
+          cd "$dir"
+          npm install
+          npm test
