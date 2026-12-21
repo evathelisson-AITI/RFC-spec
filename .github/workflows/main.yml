@@ -13,8 +13,9 @@ jobs:
           node-version: 20
       - name: Run the OAPP checks
         run: |
-          dir="$(dirname "$(find . -name package.json -not -path '*/node_modules/*' | head -1)")"
-          echo "Running in: $dir"
-          cd "$dir"
+          mkdir -p tools schemas test-vectors
+          cp check.js generate-vectors.js tools/
+          cp *.schema.json schemas/
+          cp vectors.json test-vectors/
           npm install
           npm test
