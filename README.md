@@ -1,6 +1,6 @@
-OAPP Core 0.1: Open Agent Passport Protocol
+# OAPP Core 0.1: Open Agent Passport Protocol
 
-Status: draft for open review, 20 December 2026.** Not a ratified standard, a security certification or a claim of regulatory approval.
+**Status: draft for open review, 20 December 2026.** Not a ratified standard, a security certification or a claim of regulatory approval.
 
 OAPP lets an enforcement point outside an AI agent decide, for each protected action, whether the agent may act. It defines:
 
@@ -13,7 +13,7 @@ OAPP lets an enforcement point outside an AI agent decide, for each protected ac
 
 The specification turns the five-layer safety stack of *Which Guardrails for Agent Populations?* (Thelisson, 2026) into wire formats and processing rules that independent parties can implement and test against each other.
 
-Contents
+## Contents
 
 | File | What it is |
 | --- | --- |
@@ -23,7 +23,7 @@ Contents
 | [`check.js`](check.js) | Checks the vectors: schemas, signatures, headers, chain rules, coverage, UAI check code |
 | [`generate-vectors.js`](generate-vectors.js) | Regenerates the vectors with fresh test keys |
 
-Run the checks
+## Run the checks
 
 Requires Node.js 20 or later.
 
@@ -40,24 +40,28 @@ npm test
 
 `npm run generate-vectors` creates new keys and overwrites `test-vectors/vectors.json`; copy it back to `vectors.json` at the top level. The new values will no longer match Appendix B of the specification, so update both together.
 
-Test keys
+## Test keys
 
 Every key in this repository is a test key for the fictional "Demo Bank". Implementations MUST NOT accept them in any deployment. The organisations, domains and identifiers in the examples (`bank.example`, `registry.example.ch`, `CHE-000.000.000`) are illustrative.
 
-Placeholders to settle before v0.2
+## Placeholders to settle before v0.2
 
 - The schema base URI `https://oapp.example/schemas/0.1/` is a placeholder for the project's permanent one.
 - Section 13.5 lists five gaps between the earlier reference implementation and this document.
 
-Contributing
+## Contributing
 
 Review is welcome, especially on security (section 14), privacy (section 15) and the conformance catalogue (section 13). Open an issue citing the requirement identifier (for example **LS-4** or **V13**) it concerns. See [CONTRIBUTING.md](CONTRIBUTING.md) and, for vulnerabilities, [SECURITY.md](SECURITY.md).
 
-Licence
+## Licence
 
-- Specification text (`oapp-core-0.1.md`): [CC BY 4.0](LICENSE-SPEC).
-- Code, schemas and test vectors: [Apache-2.0](LICENSE).
+OAPP is free for **non-commercial** use:
 
-Both are subject to counsel review, as the specification's status memo states.
+- Specification text (`oapp-core-0.1.md`): [CC BY-NC 4.0](LICENSE-SPEC).
+- Code, schemas and test vectors: [PolyForm Noncommercial 1.0.0](LICENSE).
+
+**Commercial use requires a separate licence.** See [COMMERCIAL.md](COMMERCIAL.md).
+
+Both licences are subject to counsel review.
 
 Editor: Eva Thelisson, AI Transparency Institute.
