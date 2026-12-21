@@ -8,7 +8,7 @@ Category: Draft standard for open review · Editor: Eva Thelisson, AI Transparen
 
 ## Status of this memo
 
-This is a draft for independent architecture and security review, the exit condition of release v0.1 in the blueprint. It is not a ratified standard, a security certification or a claim of regulatory approval, and it is not legal advice. Specification text is offered under CC BY 4.0 and code under Apache-2.0, subject to counsel review.
+This is a draft for independent architecture and security review, the exit condition of release v0.1 in the blueprint. It is not a ratified standard, a security certification or a claim of regulatory approval, and it is not legal advice. Specification text is offered under CC BY-NC 4.0, and code, schemas and test vectors under the PolyForm Noncommercial License 1.0.0, both subject to counsel review. Commercial use requires a separate licence from the editor.
 
 ## Abstract
 
