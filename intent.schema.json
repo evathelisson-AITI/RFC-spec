@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oapp.example/schemas/0.1/intent.schema.json",
+  "title": "OAPP 0.1 intent descriptor (JWS payload, typ oapp-intent+jwt, signed by the originator)",
+  "type": "object",
+  "required": ["oapp", "task_id", "purpose", "outcome", "originator", "subject", "iat", "exp"],
+  "additionalProperties": false,
+  "properties": {
+    "oapp": { "const": "intent/0.1" },
+    "task_id": { "type": "string", "maxLength": 128 },
+    "purpose": { "type": "string", "maxLength": 500 },
+    "outcome": { "type": "string", "maxLength": 500 },
+    "constraints": { "type": "array", "items": { "type": "string", "maxLength": 200 } },
+    "originator": { "type": "string", "maxLength": 512, "description": "Operator, workflow or human identifier whose key signs this descriptor" },
+    "subject": { "$ref": "common.schema.json#/$defs/uai" },
+    "iat": { "$ref": "common.schema.json#/$defs/time" },
+    "exp": { "$ref": "common.schema.json#/$defs/time" }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "EG-NEG-016",
+  "title": "Passport status unavailable (fail closed)",
+  "requirements": [
+    "STS-03"
+  ],
+  "now": 1798286400,
+  "gateway": "https://gw.example-bank.eu",
+  "trust": {
+    "https://passports.example-bank.eu": {
+      "role": "passport_issuer",
+      "keys": [
+        {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "cq0jLrMzpIyBzm8iZXdDSiIcCXgmIeoAGJ408qLva04",
+          "kid": "pi-k1"
+        }
+      ],
+      "status": "accepted"
+    },
+    "https://horos.example-bank.eu": {
+      "role": "horos_issuer",
+      "keys": [
+        {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "_zjNJUo5Af0Aq6EDE4K4-kgI4BfrtEz1B_eWQ6LsTv0",
+          "kid": "hi-k1"
+        }
+      ],
+      "status": "accepted"
+    },
+    "https://approvals.example-bank.eu": {
+      "role": "approval_service",
+      "keys": [
+        {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "GXdBduq7IWMu9BbNKJjw4rgNnHLhf3hdzFpMb5s_3FQ",
+          "kid": "as-k1"
+        }
+      ],
+      "status": "accepted"
+    }
+  },
+  "status": {
+    "lease|01JG0000000000000000000039": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhpLWsxIiwidHlwIjoib2FwcC1zdGF0dXMrand0In0.eyJleHAiOjE3OTgyODY1MTAsImlhdCI6MTc5ODI4NjM5MCwiaXNzIjoiaHR0cHM6Ly9ob3Jvcy5leGFtcGxlLWJhbmsuZXUiLCJraW5kIjoibGVhc2UiLCJvYXBwIjoiMC4xIiwic3QiOiJBQ1RJVkUiLCJzdWIiOiIwMUpHMDAwMDAwMDAwMDAwMDAwMDAwMDAzOSJ9.MQFmVZ8bnWo2A9G408-Cr6b0dRjeoNhkNQIo-nom-gdvVArT8hLDIfkPA95l27aaf9-G1_AVR6RMvhU0mv_mDw"
+  },
+  "steps": [
+    {
+      "request": {
+        "method": "GET",
+        "target": "https://api.example-bank.eu/cases/118734",
+        "action": "read",
+        "body": "sha-256:47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU"
+      },
+      "data_class": "internal",
+      "lease": "eyJhbGciOiJFZERTQSIsImtpZCI6ImhpLWsxIiwidHlwIjoib2FwcC1sZWFzZStqd3QifQ.eyJhbmMiOnsiYXV0aG9yaXR5IjoiaHR0cHM6Ly9hdXRob3JpdHkuZXhhbXBsZS5sdS9haS1zdXBlcnZpc2lvbiIsImp1cmlzZGljdGlvbiI6IkxVIiwibGVnYWxfYmFzaXMiOiJOYXRpb25hbCBBSSBzdXBlcnZpc2lvbiBhY3QsIGFydC4gMTIgKGlsbHVzdHJhdGl2ZSkiLCJwb2xpY3kiOiJodHRwczovL2hvcm9zLmV4YW1wbGUtYmFuay5ldS9wb2xpY2llcy9iYW5raW5nLXBpbG90LXYxIn0sImF1ZCI6WyJodHRwczovL2d3LmV4YW1wbGUtYmFuay5ldSJdLCJjbmYiOnsiamt0IjoieWthZ1FNbmtKcVU0RVRNUmRaclJVSnVBQTkxb0psTFFRVXhXR2pRX0RPQSJ9LCJkZWwiOnsicmVtYWluaW5nIjoxfSwiZG9lIjpbeyJhY3Rpb25zIjpbInJlYWQiLCJsaXN0Il0sImRhdGFfY2xhc3NlcyI6WyJpbnRlcm5hbCIsImNvbmZpZGVudGlhbCJdLCJyZXNvdXJjZSI6Imh0dHBzOi8vYXBpLmV4YW1wbGUtYmFuay5ldS9jYXNlcy8qIn0seyJhY3Rpb25zIjpbImNyZWF0ZSIsInVwZGF0ZSJdLCJkYXRhX2NsYXNzZXMiOlsiaW50ZXJuYWwiXSwicmVzb3VyY2UiOiJodHRwczovL2FwaS5leGFtcGxlLWJhbmsuZXUvZHJhZnRzLyoifSx7ImFjdGlvbnMiOlsiYXBwcm92ZSJdLCJkYXRhX2NsYXNzZXMiOlsiaW50ZXJuYWwiXSwicmVzb3VyY2UiOiJodHRwczovL2FwaS5leGFtcGxlLWJhbmsuZXUvcmV2aWV3cy8qIn1dLCJleHAiOjE3OTgyODcyNDAsImlhdCI6MTc5ODI4NjM0MCwiaW50Ijp7Iml0aCI6InNoYS0yNTY6blhpNlpXSTFibGhtUUFEamdhR0pjV2hnOUFzQm5nRTRYZXBlSjV3UUFzYyIsInB1cnBvc2UiOiJQcmVwYXJlIGEgcGF5bWVudC1leGNlcHRpb24gc3VtbWFyeSBmb3IgaHVtYW4gcmV2aWV3IiwidGFza19pZCI6ImNhc2UtMjAyNi0xMTg3MzQifSwiaXNzIjoiaHR0cHM6Ly9ob3Jvcy5leGFtcGxlLWJhbmsuZXUiLCJqdGkiOiIwMUpHMDAwMDAwMDAwMDAwMDAwMDAwMDAzOSIsImxpbSI6eyJtYXhfY2FsbHMiOjUwLCJtYXhfY29uY3VycmVuY3kiOjJ9LCJsaW4iOnsiZGVwdGgiOjAsInBhcmVudCI6bnVsbCwicm9vdCI6eyJpZCI6IndmOnBheW1lbnQtZXhjZXB0aW9ucyIsInR5cGUiOiJ3b3JrZmxvdyJ9fSwibmJmIjoxNzk4Mjg2MzQwLCJvYXBwIjoiMC4xIiwicHNpIjoiaHR0cHM6Ly9wYXNzcG9ydHMuZXhhbXBsZS1iYW5rLmV1IiwicHYiOjMsInJzayI6IlQxIiwic3RwIjpbImFwcHJvdmUiXSwic3RzIjoiaHR0cHM6Ly9ob3Jvcy5leGFtcGxlLWJhbmsuZXUvb2FwcC92MS9sZWFzZXMvMDFKRzAwMDAwMDAwMDAwMDAwMDAwMDAwMzkvc3RhdHVzIiwic3ViIjoib2FwcDphaWk6cGFzc3BvcnRzLmV4YW1wbGUtYmFuay5ldS8wMUpGWjlBMUIyQzNENEU1RjZHN0g4SjlLQSIsInVhaSI6Im9hcHA6dWFpOnBhc3Nwb3J0cy5leGFtcGxlLWJhbmsuZXUvMDFKRlo4UTNWNksyTTlUNFI3VzFYNVkwQUIifQ.nVl4mtEN7AWGqL5bhdhRwAWoHL_QCfSAaLmwfUzx211gmJRgABlxttin5ODjAJ7OMtjVcG1wXdyDq9kboqrfBQ",
+      "pop": "eyJhbGciOiJFZERTQSIsImp3ayI6eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IkdPWDlVTVhER01zc3J5SHdWUGNaNGFkX3ktYklKbTFmYjI3VkRxY2F0NmsifSwidHlwIjoib2FwcC1wb3Arand0In0.eyJodG0iOiJHRVQiLCJodHUiOiJodHRwczovL2FwaS5leGFtcGxlLWJhbmsuZXUvY2FzZXMvMTE4NzM0IiwiaWF0IjoxNzk4Mjg2NDAwLCJqdGkiOiIwMUpHMDAwMDAwMDAwMDAwMDAwMDAwMDA0MCIsImx0aCI6InNoYS0yNTY6ekR0RWNtWEZKcEtleFlzM3dlbzJJeVpEZFItVTM2SkFydFJfd1lBR3JQMCIsInJxaCI6InNoYS0yNTY6TzM5LWZnN0VNY1NzY3B1bGRZQUJFV2p0NVZXb2JLT0ZNQlNMa0lPdG9JSSJ9.f7NLkaA0AyrD-dbSaXd6pKP2ZXmb62OCfJ4Kbf2cvXRDJUuqOsLCzskpklvAQUmwBxu7eSoCFPwQjcvatovRAg",
+      "expect": {
+        "dec": "DENY",
+        "rsn": [
+          "status_unavailable"
+        ]
+      }
+    }
+  ]
+}

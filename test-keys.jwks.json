@@ -1,0 +1,58 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "cq0jLrMzpIyBzm8iZXdDSiIcCXgmIeoAGJ408qLva04",
+      "kid": "pi-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "_zjNJUo5Af0Aq6EDE4K4-kgI4BfrtEz1B_eWQ6LsTv0",
+      "kid": "hi-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "nvEbU3YjWQXKmpHM3tn-5OOzBaPU2UIsKChh2-0NtY8",
+      "kid": "gw-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "GXdBduq7IWMu9BbNKJjw4rgNnHLhf3hdzFpMb5s_3FQ",
+      "kid": "as-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "OI6y10STY7PZA0mFp9lXl6ktSFXXsHoVxKnwTMUODXw",
+      "kid": "rogue-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "GOX9UMXDGMssryHwVPcZ4ad_y-bIJm1fb27VDqcat6k",
+      "kid": "agent-a-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "ZbCdSV83BiR7wH1pcnbCc6_Ng2z-msGvgXn70qHpxSU",
+      "kid": "agent-b-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "BdaCvuwDvrcsrjNzgRRxx2tqKmSOskylBMp-mCshKXI",
+      "kid": "attacker-k1"
+    },
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "nvEbU3YjWQXKmpHM3tn-5OOzBaPU2UIsKChh2-0NtY8",
+      "kid": "https://gw.example-bank.eu#k1"
+    }
+  ]
+}
