@@ -3,3 +3,18 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+jobs:
+  vectors:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run the OAPP checks
+        run: |
+          dir="$(dirname "$(find . -name package.json -not -path '*/node_modules/*' | head -1)")"
+          echo "Running in: $dir"
+          cd "$dir"
+          npm install
+          npm test
