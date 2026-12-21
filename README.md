@@ -1,79 +1,59 @@
-# Open Agent Passport Protocol (OAPP)
+# OAPP Core 0.1: Open Agent Passport Protocol
 
-**Identity, authority, enforcement and trust for AI agents. Version 0.1, draft for review.**
+**Status: draft for open review, 20 December 2026.** Not a ratified standard, a security certification or a claim of regulatory approval.
 
-OAPP is a federated, vendor-neutral protocol for:
+OAPP lets an enforcement point outside an AI agent decide, for each protected action, whether the agent may act. It defines:
 
-- registering AI agents and binding them to accountable operators (the **Digital Agent Passport**)
-- granting narrow, short-lived, key-bound authority (the **HOROS lease**)
-- enforcing that authority at gateways outside the agent runtime
-- recording every decision as signed, hash-chained evidence (**receipts**)
+- a signed **Digital Agent Passport** that binds an agent to an accountable operator;
+- a **HOROS lease** that grants narrow authority for minutes, bound to the agent's key;
+- a **request signature** (RFC 9421) that proves the lease holder is present;
+- a deterministic **verification algorithm** (V1–V16) that fails closed;
+- signed, hash-chained **receipts** logged in an RFC 9162 transparency log;
+- **federated trust lists**, so each relying institution chooses whom it trusts.
 
-Each passport and lease traces back to an identifiable State authority (the *anchoring
-authority*). Issuance can be performed by public bodies or by accredited operators
-under that authority's supervision.
+The specification turns the five-layer safety stack of *Which Guardrails for Agent Populations?* (Thelisson, 2026) into wire formats and processing rules that independent parties can implement and test against each other.
 
-> OAPP is not a safety certificate. A passport is a signed set of assertions, and a
-> lease is a signed, time-bound authorisation. Enforcement applies only on
-> participating infrastructure. See the threat model in the blueprint, section 7.
+## Contents
 
-## Repository layout
+| Path | What it is |
+| --- | --- |
+| [`spec/oapp-core-0.1.md`](spec/oapp-core-0.1.md) | The Core specification: normative requirements, message formats, state machines, conformance catalogue |
+| [`schemas/`](schemas/) | Seven JSON Schema 2020-12 files (normative, also in Appendix A) |
+| [`test-vectors/vectors.json`](test-vectors/vectors.json) | Signed test vectors for a fictional banking pilot (Appendix B) |
+| [`tools/check.js`](tools/check.js) | Checks the vectors: schemas, signatures, headers, chain rules, coverage, UAI check code |
+| [`tools/generate-vectors.js`](tools/generate-vectors.js) | Regenerates the vectors with fresh test keys |
 
-| Path | Contents | Licence |
-| --- | --- | --- |
-| `spec/` | Core RFC text (`OAPP-Core-RFC-v0.1.md`), JSON Schemas, examples, changelog | CC BY 4.0 |
-| `reference/` | Reference verifier (`oapp_ref.py`): signing, narrowing check, gateway decision algorithm, receipt chains | Apache-2.0 |
-| `conformance/` | Vector generator, test runner, 47 test vectors, test keys | Apache-2.0 |
-| `profiles/` | Sector deployment profiles (planned) | CC BY 4.0 |
-| `governance/` | Charter, change control, accreditation (planned) | CC BY 4.0 |
-| `docs/` | Design blueprint v0.1 | CC BY 4.0 |
+## Run the checks
 
-## Quick start
+Requires Node.js 20 or later.
 
-```bash
-python -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
-python conformance/gen_vectors.py      # regenerate vectors (deterministic)
-python conformance/run_conformance.py  # expect: 73/73 passed
+```sh
+npm install
+npm test
 ```
 
-The suite checks:
+`npm test` runs 38 checks and exits non-zero if any fails. The same checks run on every push and pull request (see `.github/workflows/check.yml`).
 
-- **35 gateway vectors** (`EG-POS-*`, `EG-NEG-*`): expiry, audience, tampering, untrusted
-  issuers, `alg: none`, replay, stolen leases, revocation, suspended passports, stale
-  status (fail closed), scope and data-class violations, call budgets, human step-up,
-  and delegation escalation (wider scope, longer expiry, dropped step-up, missing chain,
-  cascade revocation).
-- **4 evidence vectors** (`EV-*`): intact chain, deleted receipt, altered receipt,
-  checkpoint mismatch.
-- **8 narrowing vectors** (`NAR-*`): resource-pattern subset rules, including prefix
-  confusion and host-suffix attacks.
-- **Schema checks** for all example objects and meta-schema checks for every schema.
+`npm run generate-vectors` creates new keys and overwrites `test-vectors/vectors.json`. The new values will no longer match Appendix B of the specification, so update both together.
 
-## Testing your own implementation
+## Test keys
 
-Each `conformance/vectors/EG-*.json` file has everything a gateway needs: the
-evaluation time, Trust List keys, status tokens, and one or more steps with the
-request, lease, proof, optional ancestor chain and approval, and the expected
-`{dec, rsn}`. Feed these into your gateway and compare decisions and reason codes.
-Every decision, including denials, must also produce a schema-valid receipt.
+Every key in this repository is a test key for the fictional "Demo Bank". Implementations MUST NOT accept them in any deployment. The organisations, domains and identifiers in the examples (`bank.example`, `registry.example.ch`, `CHE-000.000.000`) are illustrative.
 
-Test keys are derived from public seeds (`conformance/test-keys.jwks.json`).
-**Never use them outside tests.**
+## Placeholders to settle before v0.2
 
-## Status and roadmap
+- The schema base URI `https://oapp.example/schemas/0.1/` is a placeholder for the project's permanent one.
+- Section 13.5 lists five gaps between the earlier reference implementation and this document.
 
-| Release | Deliverable | Exit condition |
-| --- | --- | --- |
-| **v0.1 (this)** | Core RFC, schemas, state machines, reference verifier, vectors | Independent architecture and security review |
-| v0.2 | Issuer, verifier and gateway reference services; banking profile | Negative tests pass across implementations |
-| v0.3 | Two independent issuers; bank sandbox; evidence export | Cross-implementation interoperability |
-| v1.0 | Governance charter, version policy, production profile | External audit and multi-party approval |
+## Contributing
 
-The reference verifier implements EdDSA (Ed25519) only; ES256 is mandatory in the RFC
-and must be added before v0.2. It has no networking or persistence and is **not for
-production use**.
+Review is welcome, especially on security (section 14), privacy (section 15) and the conformance catalogue (section 13). Open an issue citing the requirement identifier (for example **LS-4** or **V13**) it concerns. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Contributing and security
+## Licence
 
-See `CONTRIBUTING.md` and `SECURITY.md`. Report vulnerabilities privately.
+- Specification text (`spec/`): [CC BY 4.0](LICENSE-SPEC).
+- Code, schemas and test vectors: [Apache-2.0](LICENSE).
+
+Both are subject to counsel review, as the specification's status memo states.
+
+Editor: Eva Thelisson, AI Transparency Institute.

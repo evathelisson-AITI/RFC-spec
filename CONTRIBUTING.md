@@ -1,10 +1,6 @@
 # Contributing
 
-1. Open an issue before changing normative text (anything with MUST, SHOULD or MAY).
-2. A change to a schema or to a decision rule must come with conformance vectors
-   that fail before the change and pass after it.
-3. Run `python conformance/gen_vectors.py && python conformance/run_conformance.py`
-   before opening a pull request. CI checks that vectors are reproducible.
-4. Requirement identifiers (for example `[LSE-04]`) are permanent. Retire them; never reuse them.
-
-Changes to normative text follow the change-control process in `governance/`.
+1. **Issues.** Name the section and the requirement identifier (for example `PS-1`, `DL-7`, `V8`). Say what an implementer would do wrong under the current text, and what you propose.
+2. **Pull requests.** Keep the specification, the schemas in `schemas/` and Appendix A identical. If you change an object format, regenerate the vectors, update Appendix B, and make sure `npm test` passes.
+3. **Normative language.** Use BCP 14 key words (MUST, SHOULD, MAY) in capitals only when they are normative, and give each new requirement an identifier.
+4. **Security reports.** Do not open a public issue for a flaw that could be exploited in a deployment. Contact the editor privately first.
