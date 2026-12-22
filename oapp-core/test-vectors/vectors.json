@@ -1,0 +1,526 @@
+{
+  "keys": {
+    "issuer": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "07af9QxiJT_GohS1OeS7AOx9a7ffmUST_zjn4p6VMqA",
+      "y": "Fgmi-ZXlymtlu2aEVmx-fypVhxcBwQ6BOyXtlhjXQJU"
+    },
+    "horos": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "G3DSsmx_JGiv9gZ62iY1CxvFh5dtxzExGCALiVqFMqE",
+      "y": "r1g4cH0Jqc2lFW44e_K7_fwEdCyCJO6w46kQ_G9hZEM"
+    },
+    "operator": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "vSy5sBR5yuS4mqAEBvsxWRNwEp2kj8WRcVEO7w3flQE",
+      "y": "DpdBz-mns-2CHAPdBD69ETYWBpuY-gqm_kpI9aXz_yI"
+    },
+    "agent_i01": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "4unr_qbadZKz0ZAn4KfUs6hVVI-O5yCd95P84MV8cC4",
+      "y": "hiqs3DuhmLm2Ti_-lfmWgAUXfaDFiMC3HxYY409DySQ"
+    },
+    "agent_i02": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "Qp6Ovz7ICUj4zP4GwMtwsCKHLyNS46UP1dJcFJ8f9ac",
+      "y": "k5Dur6ttrEmdnDukX61x-UUznJwxCc1f5DOmOUZuzIc"
+    },
+    "gateway": {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "W8WQf1NR_EBuF8clvlEq0F3MjgDnegRpTu34ppUggPM",
+      "y": "KvVxwxH7f5LzLFLYIV_QY766Hq1BJ7tVD6bYHurdmo4"
+    }
+  },
+  "kids": {
+    "issuer": "wFsddTl9D1fbb4O1roP2B3UcOe36j7CKrtf3fa4czbw",
+    "horos": "nDxoOB0Bk3TJMmrqH9p4TRmCmPIqKlqdzu1C2aPa22U",
+    "operator": "_C1puVkvA0J4xaoH1xWo4qdcKxVuGD6F4itF_2f8mpo",
+    "agent_i01": "Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c",
+    "agent_i02": "9-N4QSgqfnNYq7mhBaki_pcUAFvGkXzng_jLUMZwBQ4",
+    "gateway": "xshFhSAz3k4ExZvYXyP73JLpBAhjMZs_Xxf5tsIj0PI"
+  },
+  "uai": "CH-AIP-2026-VD-10406-14EK",
+  "passport": {
+    "oapp": "passport/0.1",
+    "uai": "CH-AIP-2026-VD-10406-14EK",
+    "version": 3,
+    "status": "ACTIVE",
+    "issued_at": 1797811200,
+    "valid_until": 1813363200,
+    "issuer": {
+      "id": "https://registry.example.ch/oapp",
+      "kid": "wFsddTl9D1fbb4O1roP2B3UcOe36j7CKrtf3fa4czbw"
+    },
+    "identity": {
+      "name": "Payment-exception summariser",
+      "agent_type": "document-analyst",
+      "instance_model": "cohort",
+      "max_instances": 2,
+      "keys": [
+        {
+          "kid": "Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c",
+          "jwk": {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "4unr_qbadZKz0ZAn4KfUs6hVVI-O5yCd95P84MV8cC4",
+            "y": "hiqs3DuhmLm2Ti_-lfmWgAUXfaDFiMC3HxYY409DySQ"
+          },
+          "use": "oapp-pop",
+          "instance": "i-01",
+          "hardware_backed": true
+        },
+        {
+          "kid": "9-N4QSgqfnNYq7mhBaki_pcUAFvGkXzng_jLUMZwBQ4",
+          "jwk": {
+            "kty": "EC",
+            "crv": "P-256",
+            "x": "Qp6Ovz7ICUj4zP4GwMtwsCKHLyNS46UP1dJcFJ8f9ac",
+            "y": "k5Dur6ttrEmdnDukX61x-UUznJwxCc1f5DOmOUZuzIc"
+          },
+          "use": "oapp-pop",
+          "instance": "i-02",
+          "hardware_backed": true
+        }
+      ],
+      "model": {
+        "provider": "Example model provider",
+        "name": "general-l",
+        "version": "5.1",
+        "digest": "sha-256:yIi6Afwmz2fwo-hCYjgR_KYrqHHXgXHOZoj01M_nvOY"
+      },
+      "runtime": {
+        "name": "sandbox-runtime 2.3"
+      }
+    },
+    "accountability": {
+      "operator": {
+        "name": "Demo Bank (fictional)",
+        "legal_id": "CHE-000.000.000",
+        "keys": [
+          {
+            "kid": "_C1puVkvA0J4xaoH1xWo4qdcKxVuGD6F4itF_2f8mpo",
+            "jwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "vSy5sBR5yuS4mqAEBvsxWRNwEp2kj8WRcVEO7w3flQE",
+              "y": "DpdBz-mns-2CHAPdBD69ETYWBpuY-gqm_kpI9aXz_yI"
+            }
+          }
+        ]
+      },
+      "jurisdiction": "CH-VD",
+      "accountable_role": "Head of Payment Operations",
+      "contact": "agents@bank.example"
+    },
+    "authorisation": {
+      "purpose": "Read approved policies and case records; draft payment-exception summaries for human review",
+      "prohibited": [
+        "release or modify payments",
+        "contact clients"
+      ],
+      "grants": [
+        {
+          "res": "docs.policies",
+          "ops": [
+            "read"
+          ],
+          "data_classes": [
+            "internal"
+          ]
+        },
+        {
+          "res": "cases.payment_exceptions",
+          "ops": [
+            "read"
+          ],
+          "data_classes": [
+            "confidential",
+            "client_identifying"
+          ]
+        },
+        {
+          "res": "cases.summaries",
+          "ops": [
+            "create",
+            "update",
+            "submit"
+          ]
+        }
+      ],
+      "step_up": [
+        {
+          "res": "cases.summaries",
+          "ops": [
+            "submit"
+          ]
+        }
+      ],
+      "delegation": {
+        "allowed": true,
+        "max_depth": 1,
+        "max_children": 2
+      }
+    },
+    "odd": {
+      "grants": [
+        {
+          "res": "docs.policies",
+          "ops": [
+            "read"
+          ]
+        },
+        {
+          "res": "cases.payment_exceptions",
+          "ops": [
+            "read"
+          ]
+        },
+        {
+          "res": "cases.summaries",
+          "ops": [
+            "create",
+            "update",
+            "submit"
+          ]
+        }
+      ],
+      "jurisdictions": [
+        "CH"
+      ],
+      "network_zones": [
+        "agents-payments-sandbox"
+      ],
+      "containment": "S2",
+      "valid_from": 1797811200,
+      "valid_until": 1805587200,
+      "approved_by": "https://risk.bank.example/odd-board",
+      "out_of_domain": "deny"
+    },
+    "assurance": [
+      {
+        "type": "red_team",
+        "ref": "https://verifier.example/reports/2026-118",
+        "verifier": "https://verifier.example",
+        "level": "substantial",
+        "issued_at": 1796947200,
+        "expires_at": 1812499200,
+        "limitations": "Tested on synthetic cases only"
+      }
+    ],
+    "swarm": {
+      "role": "orchestrator",
+      "cohort": "payex-pilot"
+    },
+    "disclosure": {
+      "identity": [
+        "pub",
+        "cpt",
+        "dep",
+        "int",
+        "aut"
+      ],
+      "accountability": [
+        "pub",
+        "cpt",
+        "dep",
+        "aut"
+      ],
+      "authorisation": [
+        "cpt",
+        "dep",
+        "aut"
+      ],
+      "odd": [
+        "cpt",
+        "dep",
+        "aut"
+      ],
+      "assurance": [
+        "dep",
+        "aut"
+      ],
+      "swarm": [
+        "int",
+        "aut"
+      ]
+    }
+  },
+  "passportJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtcGFzc3BvcnQrand0Iiwia2lkIjoid0ZzZGRUbDlEMWZiYjRPMXJvUDJCM1VjT2UzNmo3Q0tydGYzZmE0Y3pidyJ9.eyJvYXBwIjoicGFzc3BvcnQvMC4xIiwidWFpIjoiQ0gtQUlQLTIwMjYtVkQtMTA0MDYtMTRFSyIsInZlcnNpb24iOjMsInN0YXR1cyI6IkFDVElWRSIsImlzc3VlZF9hdCI6MTc5NzgxMTIwMCwidmFsaWRfdW50aWwiOjE4MTMzNjMyMDAsImlzc3VlciI6eyJpZCI6Imh0dHBzOi8vcmVnaXN0cnkuZXhhbXBsZS5jaC9vYXBwIiwia2lkIjoid0ZzZGRUbDlEMWZiYjRPMXJvUDJCM1VjT2UzNmo3Q0tydGYzZmE0Y3pidyJ9LCJpZGVudGl0eSI6eyJuYW1lIjoiUGF5bWVudC1leGNlcHRpb24gc3VtbWFyaXNlciIsImFnZW50X3R5cGUiOiJkb2N1bWVudC1hbmFseXN0IiwiaW5zdGFuY2VfbW9kZWwiOiJjb2hvcnQiLCJtYXhfaW5zdGFuY2VzIjoyLCJrZXlzIjpbeyJraWQiOiJIZnV3NTA4MGVMUnMyZnBUNTNtZkVNXzE4Rzg4dmM1SHRYcDc2RWE4dzBjIiwiandrIjp7Imt0eSI6IkVDIiwiY3J2IjoiUC0yNTYiLCJ4IjoiNHVucl9xYmFkWkt6MFpBbjRLZlVzNmhWVkktTzV5Q2Q5NVA4NE1WOGNDNCIsInkiOiJoaXFzM0R1aG1MbTJUaV8tbGZtV2dBVVhmYURGaU1DM0h4WVk0MDlEeVNRIn0sInVzZSI6Im9hcHAtcG9wIiwiaW5zdGFuY2UiOiJpLTAxIiwiaGFyZHdhcmVfYmFja2VkIjp0cnVlfSx7ImtpZCI6IjktTjRRU2dxZm5OWXE3bWhCYWtpX3BjVUFGdkdrWHpuZ19qTFVNWndCUTQiLCJqd2siOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJRcDZPdno3SUNVajR6UDRHd010d3NDS0hMeU5TNDZVUDFkSmNGSjhmOWFjIiwieSI6Ims1RHVyNnR0ckVtZG5EdWtYNjF4LVVVem5Kd3hDYzFmNURPbU9VWnV6SWMifSwidXNlIjoib2FwcC1wb3AiLCJpbnN0YW5jZSI6ImktMDIiLCJoYXJkd2FyZV9iYWNrZWQiOnRydWV9XSwibW9kZWwiOnsicHJvdmlkZXIiOiJFeGFtcGxlIG1vZGVsIHByb3ZpZGVyIiwibmFtZSI6ImdlbmVyYWwtbCIsInZlcnNpb24iOiI1LjEiLCJkaWdlc3QiOiJzaGEtMjU2OnlJaTZBZndtejJmd28taENZamdSX0tZcnFISFhnWEhPWm9qMDFNX252T1kifSwicnVudGltZSI6eyJuYW1lIjoic2FuZGJveC1ydW50aW1lIDIuMyJ9fSwiYWNjb3VudGFiaWxpdHkiOnsib3BlcmF0b3IiOnsibmFtZSI6IkRlbW8gQmFuayAoZmljdGlvbmFsKSIsImxlZ2FsX2lkIjoiQ0hFLTAwMC4wMDAuMDAwIiwia2V5cyI6W3sia2lkIjoiX0MxcHVWa3ZBMEo0eGFvSDF4V280cWRjS3hWdUdENkY0aXRGXzJmOG1wbyIsImp3ayI6eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6InZTeTVzQlI1eXVTNG1xQUVCdnN4V1JOd0VwMmtqOFdSY1ZFTzd3M2ZsUUUiLCJ5IjoiRHBkQnotbW5zLTJDSEFQZEJENjlFVFlXQnB1WS1ncW1fa3BJOWFYel95SSJ9fV19LCJqdXJpc2RpY3Rpb24iOiJDSC1WRCIsImFjY291bnRhYmxlX3JvbGUiOiJIZWFkIG9mIFBheW1lbnQgT3BlcmF0aW9ucyIsImNvbnRhY3QiOiJhZ2VudHNAYmFuay5leGFtcGxlIn0sImF1dGhvcmlzYXRpb24iOnsicHVycG9zZSI6IlJlYWQgYXBwcm92ZWQgcG9saWNpZXMgYW5kIGNhc2UgcmVjb3JkczsgZHJhZnQgcGF5bWVudC1leGNlcHRpb24gc3VtbWFyaWVzIGZvciBodW1hbiByZXZpZXciLCJwcm9oaWJpdGVkIjpbInJlbGVhc2Ugb3IgbW9kaWZ5IHBheW1lbnRzIiwiY29udGFjdCBjbGllbnRzIl0sImdyYW50cyI6W3sicmVzIjoiZG9jcy5wb2xpY2llcyIsIm9wcyI6WyJyZWFkIl0sImRhdGFfY2xhc3NlcyI6WyJpbnRlcm5hbCJdfSx7InJlcyI6ImNhc2VzLnBheW1lbnRfZXhjZXB0aW9ucyIsIm9wcyI6WyJyZWFkIl0sImRhdGFfY2xhc3NlcyI6WyJjb25maWRlbnRpYWwiLCJjbGllbnRfaWRlbnRpZnlpbmciXX0seyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsiY3JlYXRlIiwidXBkYXRlIiwic3VibWl0Il19XSwic3RlcF91cCI6W3sicmVzIjoiY2FzZXMuc3VtbWFyaWVzIiwib3BzIjpbInN1Ym1pdCJdfV0sImRlbGVnYXRpb24iOnsiYWxsb3dlZCI6dHJ1ZSwibWF4X2RlcHRoIjoxLCJtYXhfY2hpbGRyZW4iOjJ9fSwib2RkIjp7ImdyYW50cyI6W3sicmVzIjoiZG9jcy5wb2xpY2llcyIsIm9wcyI6WyJyZWFkIl19LHsicmVzIjoiY2FzZXMucGF5bWVudF9leGNlcHRpb25zIiwib3BzIjpbInJlYWQiXX0seyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsiY3JlYXRlIiwidXBkYXRlIiwic3VibWl0Il19XSwianVyaXNkaWN0aW9ucyI6WyJDSCJdLCJuZXR3b3JrX3pvbmVzIjpbImFnZW50cy1wYXltZW50cy1zYW5kYm94Il0sImNvbnRhaW5tZW50IjoiUzIiLCJ2YWxpZF9mcm9tIjoxNzk3ODExMjAwLCJ2YWxpZF91bnRpbCI6MTgwNTU4NzIwMCwiYXBwcm92ZWRfYnkiOiJodHRwczovL3Jpc2suYmFuay5leGFtcGxlL29kZC1ib2FyZCIsIm91dF9vZl9kb21haW4iOiJkZW55In0sImFzc3VyYW5jZSI6W3sidHlwZSI6InJlZF90ZWFtIiwicmVmIjoiaHR0cHM6Ly92ZXJpZmllci5leGFtcGxlL3JlcG9ydHMvMjAyNi0xMTgiLCJ2ZXJpZmllciI6Imh0dHBzOi8vdmVyaWZpZXIuZXhhbXBsZSIsImxldmVsIjoic3Vic3RhbnRpYWwiLCJpc3N1ZWRfYXQiOjE3OTY5NDcyMDAsImV4cGlyZXNfYXQiOjE4MTI0OTkyMDAsImxpbWl0YXRpb25zIjoiVGVzdGVkIG9uIHN5bnRoZXRpYyBjYXNlcyBvbmx5In1dLCJzd2FybSI6eyJyb2xlIjoib3JjaGVzdHJhdG9yIiwiY29ob3J0IjoicGF5ZXgtcGlsb3QifSwiZGlzY2xvc3VyZSI6eyJpZGVudGl0eSI6WyJwdWIiLCJjcHQiLCJkZXAiLCJpbnQiLCJhdXQiXSwiYWNjb3VudGFiaWxpdHkiOlsicHViIiwiY3B0IiwiZGVwIiwiYXV0Il0sImF1dGhvcmlzYXRpb24iOlsiY3B0IiwiZGVwIiwiYXV0Il0sIm9kZCI6WyJjcHQiLCJkZXAiLCJhdXQiXSwiYXNzdXJhbmNlIjpbImRlcCIsImF1dCJdLCJzd2FybSI6WyJpbnQiLCJhdXQiXX19.8OD9DJkqMvel6_5CwDQ8sLH3tqyauQz-x28oOmOo-5nsgGdXI-Uwarq9iHB9cNo9Zau22jM9ZWsGjfhJcFpX6Q",
+  "intent": {
+    "oapp": "intent/0.1",
+    "task_id": "CASE-2026-00417",
+    "purpose": "Summarise payment exception for reviewer",
+    "outcome": "Draft summary saved to case",
+    "constraints": [
+      "read-only on source records"
+    ],
+    "originator": "https://workflow.bank.example/payex",
+    "subject": "CH-AIP-2026-VD-10406-14EK",
+    "iat": 1797811260,
+    "exp": 1797812160
+  },
+  "intentJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtaW50ZW50K2p3dCIsImtpZCI6Il9DMXB1Vmt2QTBKNHhhb0gxeFdvNHFkY0t4VnVHRDZGNGl0Rl8yZjhtcG8ifQ.eyJvYXBwIjoiaW50ZW50LzAuMSIsInRhc2tfaWQiOiJDQVNFLTIwMjYtMDA0MTciLCJwdXJwb3NlIjoiU3VtbWFyaXNlIHBheW1lbnQgZXhjZXB0aW9uIGZvciByZXZpZXdlciIsIm91dGNvbWUiOiJEcmFmdCBzdW1tYXJ5IHNhdmVkIHRvIGNhc2UiLCJjb25zdHJhaW50cyI6WyJyZWFkLW9ubHkgb24gc291cmNlIHJlY29yZHMiXSwib3JpZ2luYXRvciI6Imh0dHBzOi8vd29ya2Zsb3cuYmFuay5leGFtcGxlL3BheWV4Iiwic3ViamVjdCI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsiLCJpYXQiOjE3OTc4MTEyNjAsImV4cCI6MTc5NzgxMjE2MH0.g-ufrtpM1zuKJiO8uYHeDbp9SG2usmjIdFMjCMWM2deMAZUddrxz5xalJvtq3BcMKdTw3ud3FLn2orPTISlxTg",
+  "lease": {
+    "oapp": "lease/0.1",
+    "jti": "kq3w7c1Zr8YpL0aN2vT5bQ",
+    "iss": "https://horos.bank.example",
+    "sub": "CH-AIP-2026-VD-10406-14EK/i-01",
+    "cnf": {
+      "jkt": "Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c"
+    },
+    "lin": [
+      {
+        "by": "https://workflow.bank.example/payex"
+      }
+    ],
+    "depth": 0,
+    "aud": [
+      "https://gw.bank.example/agents"
+    ],
+    "dom": [
+      {
+        "res": "cases.payment_exceptions",
+        "ops": [
+          "read"
+        ],
+        "data_classes": [
+          "confidential",
+          "client_identifying"
+        ]
+      },
+      {
+        "res": "cases.summaries",
+        "ops": [
+          "create",
+          "update"
+        ]
+      }
+    ],
+    "iat": 1797811261,
+    "nbf": 1797811261,
+    "exp": 1797811561,
+    "anc": {
+      "jur": "CH-VD",
+      "basis": "Internal directive AI-07 (demo)",
+      "policy": "oapp-banking-pilot",
+      "policy_version": "0.1"
+    },
+    "int": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtaW50ZW50K2p3dCIsImtpZCI6Il9DMXB1Vmt2QTBKNHhhb0gxeFdvNHFkY0t4VnVHRDZGNGl0Rl8yZjhtcG8ifQ.eyJvYXBwIjoiaW50ZW50LzAuMSIsInRhc2tfaWQiOiJDQVNFLTIwMjYtMDA0MTciLCJwdXJwb3NlIjoiU3VtbWFyaXNlIHBheW1lbnQgZXhjZXB0aW9uIGZvciByZXZpZXdlciIsIm91dGNvbWUiOiJEcmFmdCBzdW1tYXJ5IHNhdmVkIHRvIGNhc2UiLCJjb25zdHJhaW50cyI6WyJyZWFkLW9ubHkgb24gc291cmNlIHJlY29yZHMiXSwib3JpZ2luYXRvciI6Imh0dHBzOi8vd29ya2Zsb3cuYmFuay5leGFtcGxlL3BheWV4Iiwic3ViamVjdCI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsiLCJpYXQiOjE3OTc4MTEyNjAsImV4cCI6MTc5NzgxMjE2MH0.g-ufrtpM1zuKJiO8uYHeDbp9SG2usmjIdFMjCMWM2deMAZUddrxz5xalJvtq3BcMKdTw3ud3FLn2orPTISlxTg",
+    "cns": {
+      "max_uses": 50,
+      "rate": {
+        "n": 10,
+        "per_s": 60
+      },
+      "concurrency": 1,
+      "step_up": [
+        {
+          "res": "cases.summaries",
+          "ops": [
+            "submit"
+          ]
+        }
+      ]
+    },
+    "sts": {
+      "pv": 3,
+      "status_uri": "https://registry.example.ch/oapp/passports/CH-AIP-2026-VD-10406-14EK/status",
+      "containment": "S2"
+    }
+  },
+  "leaseJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Imhvcm9zLWxlYXNlK2p3dCIsImtpZCI6Im5EeG9PQjBCazNUSk1tcnFIOXA0VFJtQ21QSXFLbHFkenUxQzJhUGEyMlUifQ.eyJvYXBwIjoibGVhc2UvMC4xIiwianRpIjoia3EzdzdjMVpyOFlwTDBhTjJ2VDViUSIsImlzcyI6Imh0dHBzOi8vaG9yb3MuYmFuay5leGFtcGxlIiwic3ViIjoiQ0gtQUlQLTIwMjYtVkQtMTA0MDYtMTRFSy9pLTAxIiwiY25mIjp7ImprdCI6IkhmdXc1MDgwZUxSczJmcFQ1M21mRU1fMThHODh2YzVIdFhwNzZFYTh3MGMifSwibGluIjpbeyJieSI6Imh0dHBzOi8vd29ya2Zsb3cuYmFuay5leGFtcGxlL3BheWV4In1dLCJkZXB0aCI6MCwiYXVkIjpbImh0dHBzOi8vZ3cuYmFuay5leGFtcGxlL2FnZW50cyJdLCJkb20iOlt7InJlcyI6ImNhc2VzLnBheW1lbnRfZXhjZXB0aW9ucyIsIm9wcyI6WyJyZWFkIl0sImRhdGFfY2xhc3NlcyI6WyJjb25maWRlbnRpYWwiLCJjbGllbnRfaWRlbnRpZnlpbmciXX0seyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsiY3JlYXRlIiwidXBkYXRlIl19XSwiaWF0IjoxNzk3ODExMjYxLCJuYmYiOjE3OTc4MTEyNjEsImV4cCI6MTc5NzgxMTU2MSwiYW5jIjp7Imp1ciI6IkNILVZEIiwiYmFzaXMiOiJJbnRlcm5hbCBkaXJlY3RpdmUgQUktMDcgKGRlbW8pIiwicG9saWN5Ijoib2FwcC1iYW5raW5nLXBpbG90IiwicG9saWN5X3ZlcnNpb24iOiIwLjEifSwiaW50IjoiZXlKaGJHY2lPaUpGVXpJMU5pSXNJblI1Y0NJNkltOWhjSEF0YVc1MFpXNTBLMnAzZENJc0ltdHBaQ0k2SWw5RE1YQjFWbXQyUVRCS05IaGhiMGd4ZUZkdk5IRmtZMHQ0Vm5WSFJEWkdOR2wwUmw4eVpqaHRjRzhpZlEuZXlKdllYQndJam9pYVc1MFpXNTBMekF1TVNJc0luUmhjMnRmYVdRaU9pSkRRVk5GTFRJd01qWXRNREEwTVRjaUxDSndkWEp3YjNObElqb2lVM1Z0YldGeWFYTmxJSEJoZVcxbGJuUWdaWGhqWlhCMGFXOXVJR1p2Y2lCeVpYWnBaWGRsY2lJc0ltOTFkR052YldVaU9pSkVjbUZtZENCemRXMXRZWEo1SUhOaGRtVmtJSFJ2SUdOaGMyVWlMQ0pqYjI1emRISmhhVzUwY3lJNld5SnlaV0ZrTFc5dWJIa2diMjRnYzI5MWNtTmxJSEpsWTI5eVpITWlYU3dpYjNKcFoybHVZWFJ2Y2lJNkltaDBkSEJ6T2k4dmQyOXlhMlpzYjNjdVltRnVheTVsZUdGdGNHeGxMM0JoZVdWNElpd2ljM1ZpYW1WamRDSTZJa05JTFVGSlVDMHlNREkyTFZaRUxURXdOREEyTFRFMFJVc2lMQ0pwWVhRaU9qRTNPVGM0TVRFeU5qQXNJbVY0Y0NJNk1UYzVOemd4TWpFMk1IMC5nLXVmcnRwTTF6dUtKaU84dVlIZURicDlTRzJ1c21qSWRGTWpDTVdNMmRlTUFaVWRkcnh6NXhhbEp2dHEzQmNNS2RUdzN1ZDNGTG4yb3JQVElTbHhUZyIsImNucyI6eyJtYXhfdXNlcyI6NTAsInJhdGUiOnsibiI6MTAsInBlcl9zIjo2MH0sImNvbmN1cnJlbmN5IjoxLCJzdGVwX3VwIjpbeyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsic3VibWl0Il19XX0sInN0cyI6eyJwdiI6Mywic3RhdHVzX3VyaSI6Imh0dHBzOi8vcmVnaXN0cnkuZXhhbXBsZS5jaC9vYXBwL3Bhc3Nwb3J0cy9DSC1BSVAtMjAyNi1WRC0xMDQwNi0xNEVLL3N0YXR1cyIsImNvbnRhaW5tZW50IjoiUzIifX0.CEcq2bh5AosPVUGlwpebMTcVG971wRbXm57Q0_9SaQR_36RJORSNHQRYSQuN8EpojoeiprksTnSFHcGGusUnng",
+  "child": {
+    "oapp": "lease/0.1",
+    "jti": "Z9mQ4tW2xR7kB1cN0pL8sA",
+    "iss": "CH-AIP-2026-VD-10406-14EK/i-01",
+    "sub": "CH-AIP-2026-VD-10406-14EK/i-02",
+    "cnf": {
+      "jkt": "9-N4QSgqfnNYq7mhBaki_pcUAFvGkXzng_jLUMZwBQ4"
+    },
+    "lin": [
+      {
+        "by": "https://workflow.bank.example/payex"
+      },
+      {
+        "by": "CH-AIP-2026-VD-10406-14EK/i-01",
+        "lease": "vdcyu-z7aoQOi2b78AlVGa56Zq66QTFwv_pGhakiqco"
+      }
+    ],
+    "depth": 1,
+    "aud": [
+      "https://gw.bank.example/agents"
+    ],
+    "dom": [
+      {
+        "res": "cases.payment_exceptions",
+        "ops": [
+          "read"
+        ],
+        "data_classes": [
+          "confidential"
+        ]
+      }
+    ],
+    "iat": 1797811270,
+    "nbf": 1797811270,
+    "exp": 1797811450,
+    "anc": {
+      "jur": "CH-VD",
+      "basis": "Internal directive AI-07 (demo)",
+      "policy": "oapp-banking-pilot",
+      "policy_version": "0.1"
+    },
+    "int": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtaW50ZW50K2p3dCIsImtpZCI6Il9DMXB1Vmt2QTBKNHhhb0gxeFdvNHFkY0t4VnVHRDZGNGl0Rl8yZjhtcG8ifQ.eyJvYXBwIjoiaW50ZW50LzAuMSIsInRhc2tfaWQiOiJDQVNFLTIwMjYtMDA0MTciLCJwdXJwb3NlIjoiU3VtbWFyaXNlIHBheW1lbnQgZXhjZXB0aW9uIGZvciByZXZpZXdlciIsIm91dGNvbWUiOiJEcmFmdCBzdW1tYXJ5IHNhdmVkIHRvIGNhc2UiLCJjb25zdHJhaW50cyI6WyJyZWFkLW9ubHkgb24gc291cmNlIHJlY29yZHMiXSwib3JpZ2luYXRvciI6Imh0dHBzOi8vd29ya2Zsb3cuYmFuay5leGFtcGxlL3BheWV4Iiwic3ViamVjdCI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsiLCJpYXQiOjE3OTc4MTEyNjAsImV4cCI6MTc5NzgxMjE2MH0.g-ufrtpM1zuKJiO8uYHeDbp9SG2usmjIdFMjCMWM2deMAZUddrxz5xalJvtq3BcMKdTw3ud3FLn2orPTISlxTg",
+    "cns": {
+      "max_uses": 20,
+      "rate": {
+        "n": 5,
+        "per_s": 60
+      },
+      "concurrency": 1
+    },
+    "sts": {
+      "pv": 3,
+      "status_uri": "https://registry.example.ch/oapp/passports/CH-AIP-2026-VD-10406-14EK/status",
+      "containment": "S2"
+    },
+    "prn": "vdcyu-z7aoQOi2b78AlVGa56Zq66QTFwv_pGhakiqco"
+  },
+  "childJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Imhvcm9zLWxlYXNlK2p3dCIsImtpZCI6IkhmdXc1MDgwZUxSczJmcFQ1M21mRU1fMThHODh2YzVIdFhwNzZFYTh3MGMifQ.eyJvYXBwIjoibGVhc2UvMC4xIiwianRpIjoiWjltUTR0VzJ4UjdrQjFjTjBwTDhzQSIsImlzcyI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsvaS0wMSIsInN1YiI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsvaS0wMiIsImNuZiI6eyJqa3QiOiI5LU40UVNncWZuTllxN21oQmFraV9wY1VBRnZHa1h6bmdfakxVTVp3QlE0In0sImxpbiI6W3siYnkiOiJodHRwczovL3dvcmtmbG93LmJhbmsuZXhhbXBsZS9wYXlleCJ9LHsiYnkiOiJDSC1BSVAtMjAyNi1WRC0xMDQwNi0xNEVLL2ktMDEiLCJsZWFzZSI6InZkY3l1LXo3YW9RT2kyYjc4QWxWR2E1NlpxNjZRVEZ3dl9wR2hha2lxY28ifV0sImRlcHRoIjoxLCJhdWQiOlsiaHR0cHM6Ly9ndy5iYW5rLmV4YW1wbGUvYWdlbnRzIl0sImRvbSI6W3sicmVzIjoiY2FzZXMucGF5bWVudF9leGNlcHRpb25zIiwib3BzIjpbInJlYWQiXSwiZGF0YV9jbGFzc2VzIjpbImNvbmZpZGVudGlhbCJdfV0sImlhdCI6MTc5NzgxMTI3MCwibmJmIjoxNzk3ODExMjcwLCJleHAiOjE3OTc4MTE0NTAsImFuYyI6eyJqdXIiOiJDSC1WRCIsImJhc2lzIjoiSW50ZXJuYWwgZGlyZWN0aXZlIEFJLTA3IChkZW1vKSIsInBvbGljeSI6Im9hcHAtYmFua2luZy1waWxvdCIsInBvbGljeV92ZXJzaW9uIjoiMC4xIn0sImludCI6ImV5SmhiR2NpT2lKRlV6STFOaUlzSW5SNWNDSTZJbTloY0hBdGFXNTBaVzUwSzJwM2RDSXNJbXRwWkNJNklsOURNWEIxVm10MlFUQktOSGhoYjBneGVGZHZOSEZrWTB0NFZuVkhSRFpHTkdsMFJsOHlaamh0Y0c4aWZRLmV5SnZZWEJ3SWpvaWFXNTBaVzUwTHpBdU1TSXNJblJoYzJ0ZmFXUWlPaUpEUVZORkxUSXdNall0TURBME1UY2lMQ0p3ZFhKd2IzTmxJam9pVTNWdGJXRnlhWE5sSUhCaGVXMWxiblFnWlhoalpYQjBhVzl1SUdadmNpQnlaWFpwWlhkbGNpSXNJbTkxZEdOdmJXVWlPaUpFY21GbWRDQnpkVzF0WVhKNUlITmhkbVZrSUhSdklHTmhjMlVpTENKamIyNXpkSEpoYVc1MGN5STZXeUp5WldGa0xXOXViSGtnYjI0Z2MyOTFjbU5sSUhKbFkyOXlaSE1pWFN3aWIzSnBaMmx1WVhSdmNpSTZJbWgwZEhCek9pOHZkMjl5YTJac2IzY3VZbUZ1YXk1bGVHRnRjR3hsTDNCaGVXVjRJaXdpYzNWaWFtVmpkQ0k2SWtOSUxVRkpVQzB5TURJMkxWWkVMVEV3TkRBMkxURTBSVXNpTENKcFlYUWlPakUzT1RjNE1URXlOakFzSW1WNGNDSTZNVGM1TnpneE1qRTJNSDAuZy11ZnJ0cE0xenVLSmlPOHVZSGVEYnA5U0cydXNtaklkRk1qQ01XTTJkZU1BWlVkZHJ4ejV4YWxKdnRxM0JjTUtkVHczdWQzRkxuMm9yUFRJU2x4VGciLCJjbnMiOnsibWF4X3VzZXMiOjIwLCJyYXRlIjp7Im4iOjUsInBlcl9zIjo2MH0sImNvbmN1cnJlbmN5IjoxfSwic3RzIjp7InB2IjozLCJzdGF0dXNfdXJpIjoiaHR0cHM6Ly9yZWdpc3RyeS5leGFtcGxlLmNoL29hcHAvcGFzc3BvcnRzL0NILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsvc3RhdHVzIiwiY29udGFpbm1lbnQiOiJTMiJ9LCJwcm4iOiJ2ZGN5dS16N2FvUU9pMmI3OEFsVkdhNTZacTY2UVRGd3ZfcEdoYWtpcWNvIn0.T0NZB6X4sziAPRkEpgyNH2V4NnCs00Y9_cj27tmfMYuCTNHrVDcOpHjF22-NQOLdIJFKg0LqkHvoNqzZlY0iDA",
+  "status": {
+    "oapp": "status/0.1",
+    "uai": "CH-AIP-2026-VD-10406-14EK",
+    "pv": 3,
+    "status": "ACTIVE",
+    "model_digest": "sha-256:yIi6Afwmz2fwo-hCYjgR_KYrqHHXgXHOZoj01M_nvOY",
+    "keys": [
+      "Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c",
+      "9-N4QSgqfnNYq7mhBaki_pcUAFvGkXzng_jLUMZwBQ4"
+    ],
+    "revoked_leases": [],
+    "iat": 1797811255,
+    "exp": 1797811315
+  },
+  "statusJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtc3RhdHVzK2p3dCIsImtpZCI6IndGc2RkVGw5RDFmYmI0TzFyb1AyQjNVY09lMzZqN0NLcnRmM2ZhNGN6YncifQ.eyJvYXBwIjoic3RhdHVzLzAuMSIsInVhaSI6IkNILUFJUC0yMDI2LVZELTEwNDA2LTE0RUsiLCJwdiI6Mywic3RhdHVzIjoiQUNUSVZFIiwibW9kZWxfZGlnZXN0Ijoic2hhLTI1Njp5SWk2QWZ3bXoyZndvLWhDWWpnUl9LWXJxSEhYZ1hIT1pvajAxTV9udk9ZIiwia2V5cyI6WyJIZnV3NTA4MGVMUnMyZnBUNTNtZkVNXzE4Rzg4dmM1SHRYcDc2RWE4dzBjIiwiOS1ONFFTZ3Fmbk5ZcTdtaEJha2lfcGNVQUZ2R2tYem5nX2pMVU1ad0JRNCJdLCJyZXZva2VkX2xlYXNlcyI6W10sImlhdCI6MTc5NzgxMTI1NSwiZXhwIjoxNzk3ODExMzE1fQ.lYm1oSvoOE8q5_8TgUSY7xo4EEl0kjvTb6Vrm6GY8HrUxBpgunVcoTeCoxSu2d1nmA-TQ7v6k9ce8XBvhNpUpw",
+  "receipt": {
+    "oapp": "receipt/0.1",
+    "rid": "r_7Hk2mP9qW4zX1cV8bN3d",
+    "seq": 41,
+    "prev": "XshQWTDOkptDukAp76d3yZdr3r1RNLM8Vl1h5s6Kq1U",
+    "ts": 1797811300,
+    "gw": "https://gw.bank.example/agents",
+    "uai": "CH-AIP-2026-VD-10406-14EK",
+    "iid": "CH-AIP-2026-VD-10406-14EK/i-01",
+    "pv": 3,
+    "lease": "kq3w7c1Zr8YpL0aN2vT5bQ",
+    "lease_hash": "vdcyu-z7aoQOi2b78AlVGa56Zq66QTFwv_pGhakiqco",
+    "action": {
+      "res": "cases.payment_exceptions",
+      "op": "read"
+    },
+    "req": "BIrzqZ8JSmPMv8sUjq6o9FGPDAPWdiFn9pS-WIFXHZ4",
+    "decision": "ALLOW",
+    "reason": "ok",
+    "policy": {
+      "id": "oapp-banking-pilot",
+      "version": "0.1"
+    }
+  },
+  "receiptJws": "eyJhbGciOiJFUzI1NiIsInR5cCI6Im9hcHAtcmVjZWlwdCtqd3QiLCJraWQiOiJ4c2hGaFNBejNrNEV4WnZZWHlQNzNKTHBCQWhqTVpzX1h4ZjV0c0lqMFBJIn0.eyJvYXBwIjoicmVjZWlwdC8wLjEiLCJyaWQiOiJyXzdIazJtUDlxVzR6WDFjVjhiTjNkIiwic2VxIjo0MSwicHJldiI6IlhzaFFXVERPa3B0RHVrQXA3NmQzeVpkcjNyMVJOTE04VmwxaDVzNktxMVUiLCJ0cyI6MTc5NzgxMTMwMCwiZ3ciOiJodHRwczovL2d3LmJhbmsuZXhhbXBsZS9hZ2VudHMiLCJ1YWkiOiJDSC1BSVAtMjAyNi1WRC0xMDQwNi0xNEVLIiwiaWlkIjoiQ0gtQUlQLTIwMjYtVkQtMTA0MDYtMTRFSy9pLTAxIiwicHYiOjMsImxlYXNlIjoia3EzdzdjMVpyOFlwTDBhTjJ2VDViUSIsImxlYXNlX2hhc2giOiJ2ZGN5dS16N2FvUU9pMmI3OEFsVkdhNTZacTY2UVRGd3ZfcEdoYWtpcWNvIiwiYWN0aW9uIjp7InJlcyI6ImNhc2VzLnBheW1lbnRfZXhjZXB0aW9ucyIsIm9wIjoicmVhZCJ9LCJyZXEiOiJCSXJ6cVo4SlNtUE12OHNVanE2bzlGR1BEQVBXZGlGbjlwUy1XSUZYSFo0IiwiZGVjaXNpb24iOiJBTExPVyIsInJlYXNvbiI6Im9rIiwicG9saWN5Ijp7ImlkIjoib2FwcC1iYW5raW5nLXBpbG90IiwidmVyc2lvbiI6IjAuMSJ9fQ.vWztRzoHBZo8MtSnw8rZGGPuUHuo_KCibKHQ8Ds8NS4-ykgKjJuL5YvdE6xYasvcoLDF72Ar2H1bf4081FqjZA",
+  "trust": {
+    "oapp": "trust-list/0.1",
+    "publisher": "https://trust.bank.example",
+    "seq": 12,
+    "issued_at": 1797811200,
+    "next_update": 1797814800,
+    "entities": [
+      {
+        "id": "https://registry.example.ch/oapp",
+        "roles": [
+          "passport_issuer",
+          "registry"
+        ],
+        "keys": [
+          {
+            "kid": "wFsddTl9D1fbb4O1roP2B3UcOe36j7CKrtf3fa4czbw",
+            "jwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "07af9QxiJT_GohS1OeS7AOx9a7ffmUST_zjn4p6VMqA",
+              "y": "Fgmi-ZXlymtlu2aEVmx-fypVhxcBwQ6BOyXtlhjXQJU"
+            }
+          }
+        ],
+        "jurisdictions": [
+          "CH"
+        ],
+        "profiles": [
+          "oapp-banking-pilot"
+        ],
+        "max_assurance": "substantial",
+        "status_endpoint": "https://registry.example.ch/oapp/passports",
+        "accredited_by": "https://trust.bank.example",
+        "accredited_until": 1829347200
+      },
+      {
+        "id": "https://horos.bank.example",
+        "roles": [
+          "horos_issuer"
+        ],
+        "keys": [
+          {
+            "kid": "nDxoOB0Bk3TJMmrqH9p4TRmCmPIqKlqdzu1C2aPa22U",
+            "jwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "G3DSsmx_JGiv9gZ62iY1CxvFh5dtxzExGCALiVqFMqE",
+              "y": "r1g4cH0Jqc2lFW44e_K7_fwEdCyCJO6w46kQ_G9hZEM"
+            }
+          }
+        ],
+        "jurisdictions": [
+          "CH-VD"
+        ],
+        "profiles": [
+          "oapp-banking-pilot"
+        ],
+        "accredited_by": "https://trust.bank.example",
+        "accredited_until": 1829347200
+      },
+      {
+        "id": "https://gw.bank.example/agents",
+        "roles": [
+          "gateway"
+        ],
+        "keys": [
+          {
+            "kid": "xshFhSAz3k4ExZvYXyP73JLpBAhjMZs_Xxf5tsIj0PI",
+            "jwk": {
+              "kty": "EC",
+              "crv": "P-256",
+              "x": "W8WQf1NR_EBuF8clvlEq0F3MjgDnegRpTu34ppUggPM",
+              "y": "KvVxwxH7f5LzLFLYIV_QY766Hq1BJ7tVD6bYHurdmo4"
+            }
+          }
+        ],
+        "jurisdictions": [
+          "CH-VD"
+        ],
+        "accredited_by": "https://trust.bank.example",
+        "accredited_until": 1829347200
+      }
+    ],
+    "distrust": []
+  },
+  "pop": {
+    "base": "\"@method\": GET\n\"@target-uri\": https://gw.bank.example/agents/cases/payment_exceptions/CASE-2026-00417\n\"horos-lease\": eyJhbGciOiJFUzI1NiIsInR5cCI6Imhvcm9zLWxlYXNlK2p3dCIsImtpZCI6Im5EeG9PQjBCazNUSk1tcnFIOXA0VFJtQ21QSXFLbHFkenUxQzJhUGEyMlUifQ.eyJvYXBwIjoibGVhc2UvMC4xIiwianRpIjoia3EzdzdjMVpyOFlwTDBhTjJ2VDViUSIsImlzcyI6Imh0dHBzOi8vaG9yb3MuYmFuay5leGFtcGxlIiwic3ViIjoiQ0gtQUlQLTIwMjYtVkQtMTA0MDYtMTRFSy9pLTAxIiwiY25mIjp7ImprdCI6IkhmdXc1MDgwZUxSczJmcFQ1M21mRU1fMThHODh2YzVIdFhwNzZFYTh3MGMifSwibGluIjpbeyJieSI6Imh0dHBzOi8vd29ya2Zsb3cuYmFuay5leGFtcGxlL3BheWV4In1dLCJkZXB0aCI6MCwiYXVkIjpbImh0dHBzOi8vZ3cuYmFuay5leGFtcGxlL2FnZW50cyJdLCJkb20iOlt7InJlcyI6ImNhc2VzLnBheW1lbnRfZXhjZXB0aW9ucyIsIm9wcyI6WyJyZWFkIl0sImRhdGFfY2xhc3NlcyI6WyJjb25maWRlbnRpYWwiLCJjbGllbnRfaWRlbnRpZnlpbmciXX0seyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsiY3JlYXRlIiwidXBkYXRlIl19XSwiaWF0IjoxNzk3ODExMjYxLCJuYmYiOjE3OTc4MTEyNjEsImV4cCI6MTc5NzgxMTU2MSwiYW5jIjp7Imp1ciI6IkNILVZEIiwiYmFzaXMiOiJJbnRlcm5hbCBkaXJlY3RpdmUgQUktMDcgKGRlbW8pIiwicG9saWN5Ijoib2FwcC1iYW5raW5nLXBpbG90IiwicG9saWN5X3ZlcnNpb24iOiIwLjEifSwiaW50IjoiZXlKaGJHY2lPaUpGVXpJMU5pSXNJblI1Y0NJNkltOWhjSEF0YVc1MFpXNTBLMnAzZENJc0ltdHBaQ0k2SWw5RE1YQjFWbXQyUVRCS05IaGhiMGd4ZUZkdk5IRmtZMHQ0Vm5WSFJEWkdOR2wwUmw4eVpqaHRjRzhpZlEuZXlKdllYQndJam9pYVc1MFpXNTBMekF1TVNJc0luUmhjMnRmYVdRaU9pSkRRVk5GTFRJd01qWXRNREEwTVRjaUxDSndkWEp3YjNObElqb2lVM1Z0YldGeWFYTmxJSEJoZVcxbGJuUWdaWGhqWlhCMGFXOXVJR1p2Y2lCeVpYWnBaWGRsY2lJc0ltOTFkR052YldVaU9pSkVjbUZtZENCemRXMXRZWEo1SUhOaGRtVmtJSFJ2SUdOaGMyVWlMQ0pqYjI1emRISmhhVzUwY3lJNld5SnlaV0ZrTFc5dWJIa2diMjRnYzI5MWNtTmxJSEpsWTI5eVpITWlYU3dpYjNKcFoybHVZWFJ2Y2lJNkltaDBkSEJ6T2k4dmQyOXlhMlpzYjNjdVltRnVheTVsZUdGdGNHeGxMM0JoZVdWNElpd2ljM1ZpYW1WamRDSTZJa05JTFVGSlVDMHlNREkyTFZaRUxURXdOREEyTFRFMFJVc2lMQ0pwWVhRaU9qRTNPVGM0TVRFeU5qQXNJbVY0Y0NJNk1UYzVOemd4TWpFMk1IMC5nLXVmcnRwTTF6dUtKaU84dVlIZURicDlTRzJ1c21qSWRGTWpDTVdNMmRlTUFaVWRkcnh6NXhhbEp2dHEzQmNNS2RUdzN1ZDNGTG4yb3JQVElTbHhUZyIsImNucyI6eyJtYXhfdXNlcyI6NTAsInJhdGUiOnsibiI6MTAsInBlcl9zIjo2MH0sImNvbmN1cnJlbmN5IjoxLCJzdGVwX3VwIjpbeyJyZXMiOiJjYXNlcy5zdW1tYXJpZXMiLCJvcHMiOlsic3VibWl0Il19XX0sInN0cyI6eyJwdiI6Mywic3RhdHVzX3VyaSI6Imh0dHBzOi8vcmVnaXN0cnkuZXhhbXBsZS5jaC9vYXBwL3Bhc3Nwb3J0cy9DSC1BSVAtMjAyNi1WRC0xMDQwNi0xNEVLL3N0YXR1cyIsImNvbnRhaW5tZW50IjoiUzIifX0.CEcq2bh5AosPVUGlwpebMTcVG971wRbXm57Q0_9SaQR_36RJORSNHQRYSQuN8EpojoeiprksTnSFHcGGusUnng\n\"agent-model-digest\": sha-256:yIi6Afwmz2fwo-hCYjgR_KYrqHHXgXHOZoj01M_nvOY\n\"@signature-params\": (\"@method\" \"@target-uri\" \"horos-lease\" \"agent-model-digest\");created=1797811300;nonce=\"b3k2pQ9xZ1mT4vR8\";keyid=\"Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c\";alg=\"ecdsa-p256-sha256\";tag=\"oapp\"",
+    "signature": "fLPdgV5g2PLUJrtVuRfkcu2HNutYvQFD3ridTpf6ypSsLMGI2PfE4NxqYQdAjYnlAIcwAvTGj8CVrmFZL17E5Q==",
+    "signatureInput": "oapp=(\"@method\" \"@target-uri\" \"horos-lease\" \"agent-model-digest\");created=1797811300;nonce=\"b3k2pQ9xZ1mT4vR8\";keyid=\"Hfuw5080eLRs2fpT53mfEM_18G88vc5HtXp76Ea8w0c\";alg=\"ecdsa-p256-sha256\";tag=\"oapp\""
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oapp.example/schemas/0.1/receipt.schema.json",
+  "title": "OAPP 0.1 enforcement receipt (JWS payload, typ oapp-receipt+jwt)",
+  "type": "object",
+  "required": ["oapp", "rid", "seq", "prev", "ts", "gw", "uai", "action", "req", "decision", "reason", "policy"],
+  "additionalProperties": false,
+  "properties": {
+    "oapp": { "const": "receipt/0.1" },
+    "rid": { "type": "string", "pattern": "^[A-Za-z0-9_-]{16,64}$" },
+    "seq": { "type": "integer", "minimum": 0 },
+    "prev": { "anyOf": [ { "$ref": "common.schema.json#/$defs/b64u_sha256" }, { "const": "" } ] },
+    "ts": { "$ref": "common.schema.json#/$defs/time" },
+    "gw": { "$ref": "common.schema.json#/$defs/entity_id" },
+    "uai": { "anyOf": [ { "$ref": "common.schema.json#/$defs/uai" }, { "const": "unknown" } ] },
+    "iid": { "$ref": "common.schema.json#/$defs/iid" },
+    "pv": { "type": "integer", "minimum": 1 },
+    "lease": { "type": "string", "pattern": "^[A-Za-z0-9_-]{16,64}$" },
+    "lease_hash": { "$ref": "common.schema.json#/$defs/b64u_sha256" },
+    "parent": { "$ref": "common.schema.json#/$defs/b64u_sha256" },
+    "action": { "type": "object", "required": ["res", "op"], "additionalProperties": false, "properties": { "res": { "type": "string", "maxLength": 128 }, "op": { "type": "string", "maxLength": 32 }, "value": { "$ref": "common.schema.json#/$defs/money" } } },
+    "req": { "$ref": "common.schema.json#/$defs/b64u_sha256", "description": "SHA-256 of the signature base of the request, never the payload" },
+    "decision": { "$ref": "common.schema.json#/$defs/decision" },
+    "reason": { "$ref": "common.schema.json#/$defs/reason_code" },
+    "policy": { "type": "object", "required": ["id", "version"], "additionalProperties": false, "properties": { "id": { "type": "string", "maxLength": 128 }, "version": { "type": "string", "maxLength": 32 } } },
+    "narrowed": { "$ref": "common.schema.json#/$defs/grant" }
+  }
+}

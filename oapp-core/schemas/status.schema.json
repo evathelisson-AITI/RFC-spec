@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oapp.example/schemas/0.1/status.schema.json",
+  "title": "OAPP 0.1 passport status token (JWS payload, typ oapp-status+jwt)",
+  "type": "object",
+  "required": ["oapp", "uai", "pv", "status", "model_digest", "iat", "exp"],
+  "additionalProperties": false,
+  "properties": {
+    "oapp": { "const": "status/0.1" },
+    "uai": { "$ref": "common.schema.json#/$defs/uai" },
+    "pv": { "type": "integer", "minimum": 1 },
+    "status": { "$ref": "common.schema.json#/$defs/passport_status" },
+    "reason": { "$ref": "common.schema.json#/$defs/reason_code" },
+    "model_digest": { "anyOf": [ { "$ref": "common.schema.json#/$defs/digest" }, { "const": "undisclosed" } ] },
+    "keys": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/kid" }, "description": "Instance keys currently valid" },
+    "revoked_leases": { "type": "array", "maxItems": 10000, "items": { "type": "string", "pattern": "^[A-Za-z0-9_-]{16,64}$" } },
+    "iat": { "$ref": "common.schema.json#/$defs/time" },
+    "exp": { "$ref": "common.schema.json#/$defs/time" }
+  }
+}
